@@ -1,0 +1,169 @@
+{
+  "name": "extshelf",
+  "publisher": "Kazuhiro-Noguchi",
+  "author": "Kazuhiro Noguchi",
+  "displayName": "ExtShelf",
+  "description": "Organize installed VS Code extensions into custom folders in a dedicated activity bar view.",
+  "preview": true,
+  "icon": "resources/extshelf.png",
+  "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kazuhiro-Noguchi/extshelf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kazuhiro-Noguchi/extshelf/issues"
+  },
+  "license": "MPL-2.0",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "vscode",
+    "extension",
+    "extensions",
+    "organize",
+    "folders",
+    "productivity"
+  ],
+  "l10n": "./l10n",
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "extshelf_container",
+          "title": "%extshelf.container.title%",
+          "icon": "resources/shelves.svg"
+        }
+      ]
+    },
+    "views": {
+      "extshelf_container": [
+        {
+          "id": "extshelf.view",
+          "name": "%extshelf.view.name%",
+          "icon": "resources/shelves.svg"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "extshelf.createFolder",
+        "title": "%extshelf.command.createFolder%",
+        "icon": "resources/create_new_folder.svg"
+      },
+      {
+        "command": "extshelf.addExtensionToFolder",
+        "title": "%extshelf.command.addExtensionToFolder%",
+        "icon": "$(extensions)"
+      },
+      {
+        "command": "extshelf.removeFolder",
+        "title": "%extshelf.command.removeFolder%",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "extshelf.renameFolder",
+        "title": "%extshelf.command.renameFolder%",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "extshelf.removeExtensionFromFolder",
+        "title": "%extshelf.command.removeExtensionFromFolder%",
+        "icon": "$(trash)"
+      },
+      {
+        "command": "extshelf.moveExtensionToFolder",
+        "title": "%extshelf.command.moveExtensionToFolder%",
+        "icon": "$(arrow-right)"
+      },
+      {
+        "command": "extshelf.openExtensionDetails",
+        "title": "%extshelf.command.openExtensionDetails%"
+      },
+      {
+        "command": "extshelf.checkForExtensionUpdates",
+        "title": "%extshelf.command.refreshExtensions%",
+        "icon": "resources/refresh.svg"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "extshelf.createFolder",
+          "when": "view == extshelf.view",
+          "group": "navigation"
+        },
+        {
+          "command": "extshelf.checkForExtensionUpdates",
+          "when": "view == extshelf.view",
+          "group": "navigation@2"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "extshelf.addExtensionToFolder",
+          "when": "view == extshelf.view && viewItem == extshelf-folder",
+          "group": "2_folder"
+        },
+        {
+          "command": "extshelf.renameFolder",
+          "when": "view == extshelf.view && viewItem == extshelf-folder",
+          "group": "2_folder"
+        },
+        {
+          "command": "extshelf.removeFolder",
+          "when": "view == extshelf.view && viewItem == extshelf-folder",
+          "group": "3_folder"
+        },
+        {
+          "command": "extshelf.openExtensionDetails",
+          "when": "view == extshelf.view && (viewItem == extshelf-extension || viewItem == extshelf-extension-readonly)",
+          "group": "1_extension"
+        },
+        {
+          "command": "extshelf.moveExtensionToFolder",
+          "when": "view == extshelf.view && (viewItem == extshelf-extension || viewItem == extshelf-extension-readonly)",
+          "group": "2_extension"
+        },
+        {
+          "command": "extshelf.removeExtensionFromFolder",
+          "when": "view == extshelf.view && viewItem == extshelf-extension",
+          "group": "3_extension"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "npm run check-types && npm run lint && node esbuild.js",
+    "compile:dev": "node esbuild.js",
+    "watch": "npm-run-all -p watch:*",
+    "watch:esbuild": "node esbuild.js --watch",
+    "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+    "package": "npm run check-types && npm run lint && node esbuild.js --production",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vscode-test",
+    "test:quick": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.110.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.56.1",
+    "eslint": "^9.39.3",
+    "esbuild": "^0.27.3",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}

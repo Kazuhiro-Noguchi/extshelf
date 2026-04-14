@@ -1,0 +1,21 @@
+{
+  "Uncategorized": "未分類",
+  "{0} item{1}": "{0} 件",
+  "Open Extension Details": "拡張機能の詳細を開く",
+  "No extensions are available to add.": "追加できる拡張機能がありません。",
+  "Select an installed extension to add to the folder": "フォルダーに追加するインストール済み拡張機能を選択してください",
+  "Enter a folder name": "フォルダー名を入力してください",
+  "Folder name is required.": "フォルダー名は必須です。",
+  "A folder with the same name already exists.": "同じ名前のフォルダーがすでに存在します。",
+  "Enter a new folder name": "新しいフォルダー名を入力してください",
+  "Uncategorized extensions": "未分類の拡張機能",
+  "No other folder is available. Create a folder first.": "移動先フォルダーがありません。先にフォルダーを作成してください。",
+  "Select a destination folder": "移動先フォルダーを選択してください",
+  "Select an extension item to open details.": "詳細を開く拡張機能を選択してください。",
+  "Update available: v{0}": "更新あり: v{0}",
+  "{0}\\n\\nInstalled: v{1}\\nLatest: v{2}": "{0}\\n\\nインストール済み: v{1}\\n最新: v{2}",
+  "Refreshing extension list and updates...": "拡張機能一覧と更新情報を再読み込みしています...",
+  "{0} extension update{1} found.": "{0} 件の拡張機能更新が見つかりました。",
+  "No extension updates found.": "拡張機能の更新は見つかりませんでした。",
+  "Extension update check failed. Try again later.": "拡張機能の更新確認に失敗しました。時間をおいて再試行してください。"
+}

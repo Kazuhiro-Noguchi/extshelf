@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / workspace
+.vscode-test/
+*.code-workspace
+
+# Keep shareable VS Code configs, ignore personal workspace state
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Node dependencies
+node_modules/
+
+# Package manager caches
+.npm/
+.npm-cache/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Build / test outputs
+dist/
+out/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Bundles / artifacts
+*.vsix
+*.tgz
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tool caches
+.eslintcache

@@ -1,0 +1,13 @@
+{
+  "extshelf.container.title": "EXTSHELF",
+  "extshelf.view.name": "EXTSHELF",
+  "extshelf.command.createFolder": "Create Folder",
+  "extshelf.command.addExtensionToFolder": "Add Extension to Folder",
+  "extshelf.command.removeFolder": "Delete Folder",
+  "extshelf.command.renameFolder": "Rename Folder",
+  "extshelf.command.removeExtensionFromFolder": "Remove Extension from Folder",
+  "extshelf.command.moveExtensionToFolder": "Move Extension to Folder",
+  "extshelf.command.openExtensionDetails": "Open Extension Details",
+  "extshelf.command.checkForExtensionUpdates": "Check Extension Updates",
+  "extshelf.command.refreshExtensions": "Refresh Extensions"
+}

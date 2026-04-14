@@ -1,0 +1,41 @@
+# Editor / test harness
+.vscode/**
+.vscode-test/**
+
+# Source and development-only files
+src/**
+test/**
+out/**
+**/*.ts
+**/*.map
+**/*.tsbuildinfo
+
+# Dependency / cache directories
+node_modules/**
+.npm/**
+.npm-cache/**
+.pnpm-store/**
+.yarn/**
+
+# CI / VCS / docs for development
+.git/**
+.github/**
+.gitignore
+.gitattributes
+vsc-extension-quickstart.md
+
+# Local artifacts and logs
+*.vsix
+*.tgz
+*.log
+.DS_Store
+
+# Tooling configs not needed at runtime
+esbuild.js
+tsconfig*.json
+eslint.config.*
+jest.config.*
+vitest.config.*
+webpack.config.*
+rollup.config.*
+**/.vscode-test.*

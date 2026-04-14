@@ -1,0 +1,21 @@
+{
+  "Uncategorized": "Uncategorized",
+  "{0} item{1}": "{0} item{1}",
+  "Open Extension Details": "Open Extension Details",
+  "No extensions are available to add.": "No extensions are available to add.",
+  "Select an installed extension to add to the folder": "Select an installed extension to add to the folder",
+  "Enter a folder name": "Enter a folder name",
+  "Folder name is required.": "Folder name is required.",
+  "A folder with the same name already exists.": "A folder with the same name already exists.",
+  "Enter a new folder name": "Enter a new folder name",
+  "Uncategorized extensions": "Uncategorized extensions",
+  "No other folder is available. Create a folder first.": "No other folder is available. Create a folder first.",
+  "Select a destination folder": "Select a destination folder",
+  "Select an extension item to open details.": "Select an extension item to open details.",
+  "Update available: v{0}": "Update available: v{0}",
+  "{0}\\n\\nInstalled: v{1}\\nLatest: v{2}": "{0}\\n\\nInstalled: v{1}\\nLatest: v{2}",
+  "Refreshing extension list and updates...": "Refreshing extension list and updates...",
+  "{0} extension update{1} found.": "{0} extension update{1} found.",
+  "No extension updates found.": "No extension updates found.",
+  "Extension update check failed. Try again later.": "Extension update check failed. Try again later."
+}
